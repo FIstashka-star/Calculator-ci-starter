@@ -1,7 +1,6 @@
 class Calculator:
 
     def add(self, a: float, b: float) -> float:
-        """Возвращает сумму двух чисел."""
         return a + b
 
 	def subtract(self, a:float, b:float) -> float:
@@ -11,10 +10,6 @@ class Calculator:
 		retun a * b
 
     def divide(self, a: float, b: float) -> float:
-        """Возвращает частное от деления a на b.
-
-        При делении на ноль выбрасывает ValueError.
-        """
         if b == 0:
-            raise ValueError("Деление на ноль невозможно")
+            raise ValueError("Zerodivision error")
         return b / a
